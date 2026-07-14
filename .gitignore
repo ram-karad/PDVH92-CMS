@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda
+.env
+venv/
+
+# VS Code
+.vscode/
+
+# Playwright
+browser_profile/
+
+# Logs
+logs/
+*.log
+
+# Configuration
+config/config.json
+credentials.json
+token.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Python cache
+.pytest_cache/
