@@ -6,7 +6,19 @@ git clone https://github.com/ram-karad/PDVH92-CMS.git
 
 git remote add origin https://github.com/ram-karad/PDVH92-CMS.git
 
+PUSH COMMTS
+git push origin main
+
+
 ------
+--CREATING VIRTUAL ENV
+
+
+--SELECTING VIRTUAL ENV
+conda env list
+conda activate pdvh92cms
+conda info
+-----
 
 jupyter lab
 
