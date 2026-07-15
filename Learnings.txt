@@ -1,26 +1,28 @@
+
+--GIT CONFIG--
 git config --global user.email "ram.karad@gmail.com"
-
 git config --global user.name "Ram Suryawanshi"
-
 git clone https://github.com/ram-karad/PDVH92-CMS.git
-
 git remote add origin https://github.com/ram-karad/PDVH92-CMS.git
 
-PUSH COMMTS
+PUSH COMMTS TI WEB GIT
 git push origin main
 
+--CREAT VIRTUAL ENV AND EXPORT--
+conda create --name pdvh92cms python=3.10
+conda activate pdvh92cms
+conda info
+conda env export --no-builds > environment.yml
 
-------
---CREATING VIRTUAL ENV
-
-
---SELECTING VIRTUAL ENV
+SELECT VIRTUAL ENV
 conda env list
 conda activate pdvh92cms
 conda info
------
 
+
+--START JUPYTER IDE
 jupyter lab
 
+--MISC--
 conda activate base
 
