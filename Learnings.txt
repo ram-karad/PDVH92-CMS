@@ -1,0 +1,14 @@
+git config --global user.email "ram.karad@gmail.com"
+
+git config --global user.name "Ram Suryawanshi"
+
+git clone https://github.com/ram-karad/PDVH92-CMS.git
+
+git remote add origin https://github.com/ram-karad/PDVH92-CMS.git
+
+------
+
+jupyter lab
+
+conda activate base
+
